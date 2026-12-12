@@ -1,0 +1,6 @@
+apiVersion: v2
+name: webapp-stack
+description: Helm chart for WebApp API + MySQL write/read replicas with NetworkPolicy and Ingress
+type: application
+version: 0.1.0
+appVersion: "task3"
